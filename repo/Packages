@@ -218,15 +218,15 @@ Package: vn.sonnguyen.kids.roothide-v4
 Section: Utilities
 Maintainer: Hai Vo
 Architecture: iphoneos-arm64e
-Version: 0.14.37~dashboard1+roothide
+Version: 0.14.37~dashboard2+roothide
 Depends: com.iosapp.kidschanger (= 4.1.7.1+roothide), com.kidsautopro.kidsauto (= 26.10.08-10.1+roothide), roothide, firmware (>= 15.0), ldid, openssl, openssh, curl, dpkg, me.jjolano.fmwk.hookkit, me.jjolano.fmwk.modulous, me.jjolano.fmwk.rootbridge, me.jjolano.hkmodule.ellekit, cm90.crossoveripc, com.simpzan.jetsamctl
-Description: Test build for Device Info, login routing and Change reporting.
+Description: Test build with dashboard and device service restart.
 Name: KidsAuto v4 - Hai Vo
 Conflicts: vn.sonnguyen.kids.bridge-kit, vn.sonnguyen.kids.autodevices.prototype, vn.haivo.kids-dashboard
-Filename: debs/KidsAuto-v4-0.14.37-dashboard-test.deb
-Size: 5785562
-MD5sum: 9a1d6d29be833afdf71373e76dc1b9c8
-SHA1: 82fdb832e6de023d54fcadd83adbd165c46054f0
-SHA256: 86ab9c3ea5c5502a1c541c59dbbba772655480ebb5d336fef27c3c58f1c52ffb
-SHA512: a152f142b1fe9cc59a7e7291a594b9e9ccb0ad1d794647d9895d4ec18b6c22a615f82bbd20ee66c76a5ab863779390365ac71221de1d18440e24ba3d4d32e576
+Filename: debs/KidsAuto-v4-0.14.37-restart-test.deb
+Size: 5785138
+MD5sum: 721d9e8aceeaaf3685743284f8b6b3b6
+SHA1: 310d4abf5aad718d239b56dca2f7dcdc8890d875
+SHA256: 37152a7b6f4e35fb8b1657f3f70acdf614e4accff86623f1784c313197f17530
+SHA512: 937ad7fd44a41bbc7a59debe5ebb7f7127159bdd3a99342361cdbb2a7a101cdbf2f3336dbf86613e231f040792c111eb2b212e934fd1b60c5c5a04585e97c31a
 
