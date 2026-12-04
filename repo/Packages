@@ -218,30 +218,15 @@ Package: vn.sonnguyen.kids.roothide-v4
 Section: Utilities
 Maintainer: Hai Vo
 Architecture: iphoneos-arm64e
-Version: 0.14.36+roothide
+Version: 0.14.37~dashboard1+roothide
 Depends: com.iosapp.kidschanger (= 4.1.7.1+roothide), com.kidsautopro.kidsauto (= 26.10.08-10.1+roothide), roothide, firmware (>= 15.0), ldid, openssl, openssh, curl, dpkg, me.jjolano.fmwk.hookkit, me.jjolano.fmwk.modulous, me.jjolano.fmwk.rootbridge, me.jjolano.hkmodule.ellekit, cm90.crossoveripc, com.simpzan.jetsamctl
-Description: Verify applied PC Fake profile and publish identities to the apps requested by the PC; retain Safari network scope repairs.
+Description: Test build for Device Info, login routing and Change reporting.
 Name: KidsAuto v4 - Hai Vo
-Conflicts: vn.sonnguyen.kids.bridge-kit, vn.sonnguyen.kids.autodevices.prototype
-Filename: debs/KidsAuto-v4-0.14.36-pc-fake-sync-roothide.deb
-Size: 5717370
-MD5sum: ca142cc95ef671f9f9ebd6ece24471ef
-SHA1: 5154b50ea60757083c54ab0188eb070e177034f7
-SHA256: 2032bdb2b62e9733eca5dfd0947eb2bb86da7c99e158bebeb251fc86a12250f4
-SHA512: d0eed8d3c58f4d0022f69554cf9fdeeb85237c370a7288e28a7f23ea56b046313970b0b094fb5e6a4a475f6d6b5af628da4d5ed96f15e710d8959d2b6cfc1482
-
-Package: vn.haivo.kids-dashboard
-Name: KidsAuto HaiVo Dashboard
-Version: 0.1.2~trial1
-Architecture: iphoneos-arm64e
-Depends: vn.sonnguyen.kids.roothide-v4
-Description: Native dashboard and scoped app-list error handling for KidsAuto.
-Maintainer: HaiVo local trial
-Section: Tweaks
-Filename: debs/KidsAuto-HaiVo-Dashboard-0.1.2-trial.deb
-Size: 35784
-MD5sum: 8b53a8b385fc6808406e28db0d57b6a7
-SHA1: c76137497478484b564253dbb33fe802876fa82c
-SHA256: 69f2917ddbcfab393cb7e9ded9f0880a0efd3af5c6c23c639de430a8fd2cec83
-SHA512: 138a4bcdafe1b8940e83a5eede8bed9cf2135403638ddb4d56c957414bf56e91b54adcf8d56f00fd709fe208ff7130e6355d0b238c6f8d50be205c42466a35fc
+Conflicts: vn.sonnguyen.kids.bridge-kit, vn.sonnguyen.kids.autodevices.prototype, vn.haivo.kids-dashboard
+Filename: debs/KidsAuto-v4-0.14.37-dashboard-test.deb
+Size: 5785562
+MD5sum: 9a1d6d29be833afdf71373e76dc1b9c8
+SHA1: 82fdb832e6de023d54fcadd83adbd165c46054f0
+SHA256: 86ab9c3ea5c5502a1c541c59dbbba772655480ebb5d336fef27c3c58f1c52ffb
+SHA512: a152f142b1fe9cc59a7e7291a594b9e9ccb0ad1d794647d9895d4ec18b6c22a615f82bbd20ee66c76a5ab863779390365ac71221de1d18440e24ba3d4d32e576
 
