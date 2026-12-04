@@ -230,3 +230,18 @@ SHA1: 5154b50ea60757083c54ab0188eb070e177034f7
 SHA256: 2032bdb2b62e9733eca5dfd0947eb2bb86da7c99e158bebeb251fc86a12250f4
 SHA512: d0eed8d3c58f4d0022f69554cf9fdeeb85237c370a7288e28a7f23ea56b046313970b0b094fb5e6a4a475f6d6b5af628da4d5ed96f15e710d8959d2b6cfc1482
 
+Package: vn.haivo.kids-dashboard
+Name: KidsAuto HaiVo Dashboard
+Version: 0.1.1~trial1
+Architecture: iphoneos-arm64e
+Depends: vn.sonnguyen.kids.roothide-v4
+Description: Native dashboard and scoped app-list error handling for KidsAuto.
+Maintainer: HaiVo local trial
+Section: Tweaks
+Filename: debs/KidsAuto-HaiVo-Dashboard-0.1.1-trial.deb
+Size: 31768
+MD5sum: 416cc152a6ed1acc0ea724b9cb819433
+SHA1: 427f4f9c274fa7243d87fa34c74d4e7dfee33285
+SHA256: a064fce0d175e506483133b5bd274d5b77cc7c7e5afed11595458f8f562514c2
+SHA512: 98e82a008091739317d3468cb1d0cca2298ad7b9a58425a293eeabca1e4b760fbabb5d04130e44d67b0d311b1b9e73011625bc2939d3f7f5f128bdfe2833651c
+
