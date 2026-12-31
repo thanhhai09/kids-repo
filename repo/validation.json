@@ -32,6 +32,14 @@
       "Filename": "debs/KidsAuto-v4-0.14.38-roothide.deb",
       "Size": "6037822",
       "SHA256": "39d08c9f34512f01aff8c7cb7bff07b2b6dfd8ace4ea5ec1ce4471aacba8e0b8"
+    },
+    {
+      "Package": "vn.sonnguyen.kids.roothide-v4",
+      "Version": "0.14.39+roothide",
+      "Architecture": "iphoneos-arm64e",
+      "Filename": "debs/KidsAuto-v4-0.14.39-roothide.deb",
+      "Size": "6038048",
+      "SHA256": "7aefe40e81d95f86f8917c9024c5b2a5991818a75100742cf3bb4e5f7c3de8a7"
     }
   ]
 }

@@ -262,3 +262,19 @@ SHA1: 430bf723d621d1e1311a2e1f10453c9858395056
 SHA256: 39d08c9f34512f01aff8c7cb7bff07b2b6dfd8ace4ea5ec1ce4471aacba8e0b8
 SHA512: 9b7aa037126687e3497ef3236fc2a02d7aee4efdf15c04f84e2ff3ded606c1aaa8f95c305d3d66083c512753af21b1df430171a20d3419e9db28ffd6e6c10d75
 
+Package: vn.sonnguyen.kids.roothide-v4
+Section: Utilities
+Maintainer: Hai Vo
+Architecture: iphoneos-arm64e
+Version: 0.14.39+roothide
+Depends: com.iosapp.kidschanger (= 4.1.7.1+roothide), com.kidsautopro.kidsauto (= 26.10.08-10.1+roothide), roothide, firmware (>= 15.0), ldid, openssl, openssh, curl, dpkg, me.jjolano.fmwk.hookkit, me.jjolano.fmwk.modulous, me.jjolano.fmwk.rootbridge, me.jjolano.hkmodule.ellekit, cm90.crossoveripc, com.simpzan.jetsamctl
+Description: ChangeInfor device profiles, app selection, and scoped app data cleanup for RootHide.
+Name: KidsAuto v4 - Hai Vo
+Conflicts: vn.sonnguyen.kids.bridge-kit, vn.sonnguyen.kids.autodevices.prototype, vn.haivo.kids-dashboard
+Filename: debs/KidsAuto-v4-0.14.39-roothide.deb
+Size: 6038048
+MD5sum: 02b6314630e98a7990017deb2167be2d
+SHA1: bce8c849bac9fe106211dd2ea7f6774e6a435078
+SHA256: 7aefe40e81d95f86f8917c9024c5b2a5991818a75100742cf3bb4e5f7c3de8a7
+SHA512: 46905fa20a04d30b1f8404080357a885af2434566ee9c3a2212c987d1fac2cab9240902516b42ffcd1c91cbe8f9a026828b8febcb0dec90fd3eff10f2485051c
+
