@@ -19,11 +19,11 @@
     },
     {
       "Package": "vn.sonnguyen.kids.roothide-v4",
-      "Version": "0.14.37~dashboard8+roothide",
+      "Version": "0.14.37+roothide",
       "Architecture": "iphoneos-arm64e",
-      "Filename": "debs/KidsAuto-v4-0.14.37-dashboard8-roothide.deb",
-      "Size": "6037778",
-      "SHA256": "a72203aaf82b1a0ee9ec39ba2ad66dafd5e4223d352f5cf738108b8ef43c21ec"
+      "Filename": "debs/KidsAuto-v4-0.14.37-roothide.deb",
+      "Size": "6037776",
+      "SHA256": "2544fce1cbdf887833ef6f616f39a0ed92f7dd3cdd3cc57740358bd5758067bc"
     }
   ]
 }
