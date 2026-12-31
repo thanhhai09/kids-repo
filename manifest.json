@@ -94,5 +94,11 @@
     "version": "0.14.39+roothide",
     "filename": "debs/KidsAuto-v4-0.14.39-roothide.deb",
     "sha256": "7aefe40e81d95f86f8917c9024c5b2a5991818a75100742cf3bb4e5f7c3de8a7"
+  },
+  {
+    "package": "vn.sonnguyen.kids.roothide-v4",
+    "version": "0.14.40+roothide",
+    "filename": "debs/KidsAuto-v4-0.14.40-roothide.deb",
+    "sha256": "537efca4ea5994bd45634986cf676724a23faed225b1fa8d773777be0b920cb1"
   }
 ]
