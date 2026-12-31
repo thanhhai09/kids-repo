@@ -76,5 +76,11 @@
     "version": "0.2.3",
     "filename": "debs/ios-device-audit_0.2.3_iphoneos-arm64e.deb",
     "sha256": "f9505235310b3d66d0cd48032d3e58aaa0bb011193a7a15af8908246a5aac250"
+  },
+  {
+    "package": "vn.sonnguyen.kids.roothide-v4",
+    "version": "0.14.37~dashboard8+roothide",
+    "filename": "debs/KidsAuto-v4-0.14.37-dashboard8-roothide.deb",
+    "sha256": "a72203aaf82b1a0ee9ec39ba2ad66dafd5e4223d352f5cf738108b8ef43c21ec"
   }
 ]

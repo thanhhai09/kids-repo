@@ -16,6 +16,14 @@
       "Filename": "debs/ios-device-audit_0.2.5_iphoneos-arm64e.deb",
       "Size": "52914",
       "SHA256": "2ff5ecd001b0cde34177226d5a7f72e8921360f55cb2a89b7041402edb02e581"
+    },
+    {
+      "Package": "vn.sonnguyen.kids.roothide-v4",
+      "Version": "0.14.37~dashboard8+roothide",
+      "Architecture": "iphoneos-arm64e",
+      "Filename": "debs/KidsAuto-v4-0.14.37-dashboard8-roothide.deb",
+      "Size": "6037778",
+      "SHA256": "a72203aaf82b1a0ee9ec39ba2ad66dafd5e4223d352f5cf738108b8ef43c21ec"
     }
   ]
 }
